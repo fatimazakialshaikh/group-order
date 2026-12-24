@@ -1,4 +1,6 @@
-## Group Order
+# Group Order
+
+## About
 
 A system that manages online group orders, validates order requirements, and calculates shared delivery costs.
 
