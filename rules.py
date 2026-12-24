@@ -1,4 +1,4 @@
-Rules for a group order from an online store.
+"""Rules for a group order from an online store"""
 
 MIN_PEOPLE = 2
 MAX_PEOPLE = 6
