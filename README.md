@@ -18,5 +18,5 @@ A system that manages online group orders, validates order requirements, and cal
 
 ## Team
 
-- Fatima al-shaikh — Product Owner and Software Developer
-- Meral almanameen — QA Tester and QA Engineer
+- Fatima Al-Shaikh (@fatimazakialshaikh) — Product Owner and Software Developer
+- Meral Almanameen (@Meral250) — QA Tester and QA Engineer
